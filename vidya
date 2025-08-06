@@ -1,0 +1,39 @@
+import java.util.scanner;
+public static QuadraticEquation
+{
+public static void main(String []args)
+{
+Scanner sc=newScanner(System.in);
+System.out.println("enter value of a:");
+double a=sc.nextDouble();
+System.out.println("enter value of b:");
+double b=sc.nextDouble();
+System.out.println("enter value of c:");
+double c=sc.nextDouble();
+double D=b*b-4*a*c;
+System.out.println("Discriminant(D)="+D);
+if(D>-0)
+{
+System.out.primntln("roots are real and distinct:");
+double root 1=(-b+Math.sqrt(D))/(2*a);
+double root 2=(-b-Math.sqrt(D))/(2*a);
+System.out.println("Root 1="root 1);
+System.out.println("Root 2="root 2);
+}
+else if(D==0)
+{
+System.out.println("roots are real and equal:");
+double root=-b/(2*a);
+System.out.println("root="+root);
+}
+else
+{
+System.outprintln("roots are imaginary(complex):");
+double realpart=-b/(2*a);
+double imagpart=Math.sqrt(-D)/(2*a);
+System.out.println("Roots 1=:"+realpart+"+"+imagpart+"I");
+System.out.println("Roots 2=:"+realpart+"-"+imagpart+"i");
+sc.close();
+}
+}
+}
